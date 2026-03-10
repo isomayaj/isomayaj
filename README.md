@@ -1,5 +1,8 @@
 ## Hi there 👋
-
+I am currently in my first year as a ECE student
+I am currently learning alot of things like video editing , github and about blockchain.
+I also like to play video games alot in my free time.
+                    
 <!--
 **isomayaj/isomayaj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
